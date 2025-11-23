@@ -1,0 +1,133 @@
+body {
+    margin: 0;
+    background: #000;
+    font-family: Arial, sans-serif;
+    color: white;
+    text-align: center;
+}
+
+/* HEADER */
+header {
+    background: #111;
+    padding: 15px 0;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 40px;
+    align-items: center;
+}
+
+.logo {
+    color: #4AA3FF;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav a {
+    margin: 0 10px;
+    font-size: 15px;
+    color: #fff;
+}
+
+/* TITLE */
+.title {
+    margin: 25px 0;
+    background: white;
+    color: black;
+    font-size: 28px;
+    width: 200px;
+    padding: 10px;
+    border-radius: 20px;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* DEMO BLOCKS */
+.demo {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px;
+}
+
+.block {
+    width: 200px;
+    height: 180px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+}
+
+.relative {
+    width: 120px;
+    height: 60px;
+    background: #00ff00;
+    position: relative;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.absolute {
+    width: 130px;
+    height: 80px;
+    background: red;
+    position: absolute;
+    top: -40px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.round {
+    border-radius: 50px;
+}
+
+/* INFORMATION */
+.info-title {
+    margin-top: 30px;
+    background: white;
+    color: black;
+    font-size: 26px;
+    padding: 10px 30px;
+    width: 220px;
+    border-radius: 20px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.info {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 30px 0;
+}
+
+.card {
+    width: 180px;
+    background: #551d1d;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.card h3 {
+    margin-top: 0;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+/* FOOTER HINTS */
+.footer-hints {
+    margin: 20px 0;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    color: white;
+    font-size: 18px;
+}
